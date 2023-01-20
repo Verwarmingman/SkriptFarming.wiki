@@ -1,6 +1,6 @@
 **🍞 Skript Farming 🍞 [1.16 - 1.19]**
 
-This skript allows you to harvest crops,  collect custom crop loot and create custom farming hoe enchantments. It includes a custom currency, custom enchantments and changeable sound/message system.
+This skript allows you to harvest crops,  collect custom crop loot and create custom farming enchantments. It includes a custom currency, custom enchantments and changeable sound/message system.
 Place the skript inside your /scripts folder, /sk reload farming and the folder /plugins/CustomFarming with messages.yml, config.yml, enchants.yml and rewards.yml should be generated automatically! Regen the default files by removing the old ones.
 
 Please message **Pieter#8471** on discord for support or join my discord https://discord.gg/FM6RehvA3E.
